@@ -19,7 +19,7 @@
     "@types/webxr": "^0.5.19",
     "ts-loader": "^9.5.1",
     "typescript": "^5.5.4",
-    "webpack": "^5.93.0",
+    "webpack": "^5.113.0",
     "webpack-cli": "^5.1.4"
   }
 }
